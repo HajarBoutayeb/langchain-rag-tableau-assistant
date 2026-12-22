@@ -10,7 +10,7 @@
 
 * 🔎 Advanced Retrieval (MultiQuery + Reranking)
 * 🧠 Context-aware conversation (chat memory)
-* 📄 Source-grounded answers (no hallucination)
+* 📄 Source-grounded answers with citations, evaluated with RAGAS
 * 🧪 Automatic evaluation with RAGAS
 * ⚡ Fast inference using Groq + Llama 3.3 70B
 
@@ -225,10 +225,10 @@ The notebook contains:
 ## 👩‍💻 Author
 
 **Hajar Boutayeb**
-🎓 Master’s student in Data Science & Big Data  
+🎓 Junior Data Scientist / AI Engineer — Master's in Data Science & Big Data (FSBM, Casablanca)  
 💡 Passionate about AI, Data Science, and intelligent systems
 
-📫 Open to internships and collaboration opportunities
+📫 Open to junior Data/AI roles, freelance missions and collaboration
 
 ---
 
