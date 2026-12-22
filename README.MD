@@ -225,7 +225,7 @@ The notebook contains:
 ## 👩‍💻 Author
 
 **Hajar Boutayeb**
-🎓 Data Scientist / AI Engineer — Master Data Science & Big Data (FSBM, Casablanca)  
+🎓 Data Scientist / Data Analyst — Master Data Science & Big Data (FSBM, Casablanca)  
 💡 Passionate about AI, Data Science, and intelligent systems
 
 📫 Open to Data/AI roles, freelance missions and collaboration
